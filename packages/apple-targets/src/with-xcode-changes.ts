@@ -1,5 +1,6 @@
 import {
   PBXBuildFile,
+  PBXCopyFilesBuildPhase,
   PBXFileReference,
   PBXFileSystemSynchronizedBuildFileExceptionSet,
   PBXFileSystemSynchronizedRootGroup,
@@ -325,9 +326,6 @@ async function applyXcodeChanges(
           PBXNativeTarget.is(t) && t.isWatchOSTarget(),
       );
       if (watchTarget) {
-        const {
-          PBXCopyFilesBuildPhase,
-        } = require("@bacons/xcode/build/api/PBXSourcesBuildPhase");
         const existingPhase = watchTarget.props.buildPhases.find(
           (phase: any) =>
             PBXCopyFilesBuildPhase.is(phase) &&
