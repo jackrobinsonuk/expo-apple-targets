@@ -141,7 +141,6 @@ function createActionConfigurationList({
     SWIFT_EMIT_LOC_STRINGS: "YES",
     SWIFT_VERSION: "5.0",
     TARGETED_DEVICE_FAMILY: "1,2",
-    // @ts-expect-error
     LOCALIZATION_PREFERS_STRING_CATALOGS: "YES",
     ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: "YES",
   };
@@ -185,7 +184,6 @@ function createAppIntentConfigurationList({
   bundleId,
 }: XcodeSettings): { debug: BuildSettings; release: BuildSettings } {
   const commonBuildSettings: BuildSettings = {
-    // @ts-expect-error
     ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: "YES",
     CLANG_ANALYZER_NONNULL: "YES",
     CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION: "YES_AGGRESSIVE",
