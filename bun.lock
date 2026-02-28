@@ -63,7 +63,7 @@
     },
     "packages/apple-targets": {
       "name": "@bacons/apple-targets",
-      "version": "4.0.4",
+      "version": "4.0.5",
       "dependencies": {
         "@bacons/xcode": "1.0.0-alpha.30",
         "@react-native/normalize-colors": "^0.79.2",
